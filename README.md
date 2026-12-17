@@ -1,3 +1,12 @@
+# 截图
+<img width="480" height="270" alt="2026-12-17 18-34-23" src="https://github.com/user-attachments/assets/87eb763a-443a-4ada-aa1d-24bd5a805ce1" />
+<img width="480" height="270" alt="ezgif com-optimize" src="https://github.com/user-attachments/assets/efb1438e-1f26-4f99-a9c6-7d8336ea0961" />
+<img width="480" height="270" alt="2026-12-1718-32-37-ezgif com-optimize" src="https://github.com/user-attachments/assets/89291111-ba44-428d-b45a-693053be19b0" />
+<img width="480" height="270" alt="2026-12-1718-40-13-ezgif com-optimize" src="https://github.com/user-attachments/assets/f2e3c088-186c-4b33-b21c-8854dd1384b4" />
+
+
+
+
 # FractureFramework — 上古卷轴 5 运行时物理破坏框架
 
 > 让一份 NIF 里"完整模型 + 碎块模型"在游戏里真正活起来：平时是一整块墙/门/柱，
