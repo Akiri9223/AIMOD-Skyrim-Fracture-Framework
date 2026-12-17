@@ -246,7 +246,7 @@ HANDOVER.md                 开发交接与变更记录（含每次 bug 的根�
 * Blender 的 pyNifly / Cell Fracture 生态
 
 # 已知的问题
-1:在blender里无法根绝模型材质分界来生成碎块模型
+1:在blender里无法根据模型材质分界来生成碎块模型
 
 2:特效的发射方向会跟着碎块模型一起旋转
 
