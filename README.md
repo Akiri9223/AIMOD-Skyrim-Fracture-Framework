@@ -245,7 +245,9 @@ HANDOVER.md                 开发交接与变更记录（含每次 bug 的根�
 * [SKSE64](https://skse.silverlock.org/)
 * Blender 的 pyNifly / Cell Fracture 生态
 
-## 10. 许可
+# 已知的问题
+1:在blender里无法根绝模型材质分界来生成碎块模型
 
-当前仓库还没有放 `LICENSE` 文件。开源前请先选定许可证（建议 MIT/Apache-2.0）；
-未声明时默认保留所有权利。
+2:特效的发射方向会跟着碎块模型一起旋转
+
+3:碎块变成动态时,常常因为相邻的碰撞模型卡住导致分离不出来,看起来违和.
