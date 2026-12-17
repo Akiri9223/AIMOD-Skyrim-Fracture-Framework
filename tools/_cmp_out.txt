@@ -1,0 +1,116 @@
+﻿==============================================================================
+FILE      : C:\Users\Chipachipy\Desktop\没问题.nif
+root      : DestructionRoot [BSFadeNode] flags=524302 (0x8000E)
+BSXFlags  : 74 (0x4A)
+------------------------------------------------------------------------------
+NODE 'DestructionRoot' [BSFadeNode] flags=524302 (0x8000E) parent=None shape=False
+     xform t=[0.0000, 0.0000, 0.0000] s=1.0000
+NODE 'Cube_i' [NiNode] flags=0 (0x0) parent='DestructionRoot' shape=False
+     xform t=[0.0000, 0.0000, 0.0000] s=1.0000
+     collision: bhkCollisionObject flags=1 (0x1) target=2 body=8
+       body: bhkRigidBody
+         shapeID                      = 6
+         motionSystem                 = 1 (0x1)
+         mass                         = 1.0
+         linearDamping                = 0.10000000149011612
+         angularDamping               = 0.05000000074505806
+         timeFactor                   = 1.0
+         gravityFactor                = 1.0
+         friction                     = 0.5
+         rollingFrictionMult          = 0.0
+         restitution                  = 0.4000000059604645
+         maxLinearVelocity            = 104.4000015258789
+         maxAngularVelocity           = 31.56999969482422
+         penetrationDepth             = 0.15000000596046448
+         deactivatorType              = 1
+         solverDeactivation           = 1
+         qualityType                  = 1
+         autoRemoveLevel              = 0
+         responseModifierFlag         = 0
+         numShapeKeysInContactPointProps = 3
+         forceCollideOntoPpu          = 0
+         collisionFilter_layer        = 1
+         collisionFilter_flags        = 0
+         collisionFilter_group        = 0
+         collisionFilterCopy_layer    = 1
+         collisionFilterCopy_flags    = 0
+         collisionFilterCopy_group    = 0
+         collisionResponse            = 1
+         collisionResponse2           = 1
+         bodyFlags                    = 0
+         bodyFlagsInt                 = 0
+         childCount                   = 1
+         constraintCount              = 0
+         broadPhaseType               = 1
+         worldObjData                 = 0
+         worldObjSize                 = 0
+         unknownInt1                  = 5439488
+         unknownInt2                  = 0
+         unused3                      = 0
+         translation                  = [0.0000, 0.0000, 0.0000, 0.0000]
+         rotation                     = [0.0000, 0.0000, 0.0000, 1.0000]
+         center                       = [0.0000, 0.0000, 0.0000, 0.0000]
+         inertiaMatrix                = [1.0000, 0.0000, 0.0000, 0.0000, 0.0000, 1.0000, 0.0000, 0.0000, 0.0000, 0.0000, 1.0000, 0.0000]
+         shape: {'shapeType': 'bhkConvexVerticesShape'}
+NODE 'Cube_i_Mesh' [BSTriShape] flags=0 (0x0) parent='Cube_i' shape=False
+     xform t=[0.0000, 0.0000, 0.0000] s=1.0000
+------------------------------------------------------------------------------
+shapes: [{'name': 'Cube_i_Mesh', 'type': 'BSTriShape', 'numVertices': None, 'numTriangles': None}]
+==============================================================================
+FILE      : C:\Users\Chipachipy\Desktop\有问题.nif
+root      : DestructionRoot [BSFadeNode] flags=524302 (0x8000E)
+BSXFlags  : 74 (0x4A)
+------------------------------------------------------------------------------
+NODE 'DestructionRoot' [BSFadeNode] flags=524302 (0x8000E) parent=None shape=False
+     xform t=[0.0000, 0.0000, 0.0000] s=1.0000
+NODE 'Cube_i' [NiNode] flags=0 (0x0) parent='DestructionRoot' shape=False
+     xform t=[0.0000, 0.0000, 0.0000] s=1.0000
+     collision: bhkCollisionObject flags=1 (0x1) target=2 body=4
+       body: bhkRigidBody
+         shapeID                      = 3
+         motionSystem                 = 1 (0x1)
+         mass                         = 5.0
+         linearDamping                = 0.10000000149011612
+         angularDamping               = 0.05000000074505806
+         timeFactor                   = 1.0
+         gravityFactor                = 1.0
+         friction                     = 0.5
+         rollingFrictionMult          = 1.0
+         restitution                  = 0.4000000059604645
+         maxLinearVelocity            = 104.4000015258789
+         maxAngularVelocity           = 31.56999969482422
+         penetrationDepth             = 0.15000000596046448
+         deactivatorType              = 1
+         solverDeactivation           = 1
+         qualityType                  = 1
+         autoRemoveLevel              = 0
+         responseModifierFlag         = 0
+         numShapeKeysInContactPointProps = 0
+         forceCollideOntoPpu          = 0
+         collisionFilter_layer        = 1
+         collisionFilter_flags        = 0
+         collisionFilter_group        = 0
+         collisionFilterCopy_layer    = 1
+         collisionFilterCopy_flags    = 0
+         collisionFilterCopy_group    = 0
+         collisionResponse            = 1
+         collisionResponse2           = 1
+         bodyFlags                    = 0
+         bodyFlagsInt                 = 0
+         childCount                   = 1
+         constraintCount              = 0
+         broadPhaseType               = 1
+         worldObjData                 = 0
+         worldObjSize                 = 0
+         unknownInt1                  = 0
+         unknownInt2                  = 0
+         unused3                      = 0
+         translation                  = [0.0000, 0.0000, 0.0000, 0.0000]
+         rotation                     = [0.0000, 0.0000, 0.0000, 1.0000]
+         center                       = [0.0000, 0.0000, 0.0000, 0.0000]
+         inertiaMatrix                = [1.0000, 0.0000, 0.0000, 0.0000, 1.0000, 0.0000, 0.0000, 0.0000, 1.0000, 0.0000, 0.0000, 0.0000]
+         shape: {'shapeType': 'bhkConvexVerticesShape'}
+NODE 'Cube_i_Mesh' [BSTriShape] flags=0 (0x0) parent='Cube_i' shape=False
+     xform t=[0.0000, 0.0000, 0.0000] s=1.0000
+------------------------------------------------------------------------------
+shapes: [{'name': 'Cube_i_Mesh', 'type': 'BSTriShape', 'numVertices': None, 'numTriangles': None}]

@@ -1,0 +1,52 @@
+# ---- 构建产物 / 依赖（不要上传）----
+build2/
+build/
+vcpkg_installed/
+.tmp/
+
+# ---- 本地回滚快照（含 DLL 二进制）----
+_rollback_keep/
+
+# ---- 崩溃/日志 ----
+alsoft_error.txt
+*.log
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+
+# ---- out/ 里的临时产物（只保留 blender_fracture_builder.py）----
+out/__pycache__/
+out/*.pyc
+out/_diag_*.py
+out/_patch_*.py
+out/_*check*.py
+out/_cmp_*.py
+out/_nif_*.py
+out/_raw_nif*.py
+out/_introspect_node*.py
+out/_strings.py
+out/_hex.py
+out/_extract.py
+out/_ast*.py
+out/_strip_bom*.py
+out/_probe_smoke.py
+out/_sample_emit.py
+out/_scan_nif_names.py
+out/_test_*.py
+out/_diff_tables.py
+out/_launch_probe.cpp
+out/_door_dump.txt
+out/_log_*.txt
+out/*.obj
+out/*.exe
+out/*.nif
+out/_graph_test.json
+
+# ---- IDE / 系统 ----
+.vs/
+.vscode/
+*.user
+*.suo
+Thumbs.db
+desktop.ini
